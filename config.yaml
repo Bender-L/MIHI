@@ -1,0 +1,21 @@
+seed: 42
+batch_size: 32
+num_workers: 4
+learning_rate1: 0.0001
+learning_rate2: 0.0001
+Lambda: 5
+
+
+num_epoch: 25
+CUDA_VISIBLE_DEVICES: '0'
+
+resume: 0
+
+split_id: 0
+split_dir: 'csv/Camelyon16/split/811'
+output_dir0: 'run'
+output_dir1: 'test_time'
+output_dir2: 'k0'
+description: '.....'
+val: 0
+cp_loss: 1
